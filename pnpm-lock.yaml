@@ -4,10 +4,16 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
+overrides:
+  livemdx: 'link:'
+
 importers:
 
   .:
     dependencies:
+      livemdx:
+        specifier: 'link:'
+        version: 'link:'
       react:
         specifier: ^19.2.6
         version: 19.2.6

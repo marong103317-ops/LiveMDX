@@ -1,9 +1,10 @@
 {
   "name": "@livemdx/components",
-  "version": "0.0.1",
+  "version": "0.1.0",
   "private": false,
   "type": "module",
   "main": "./index.js",
+  "files": ["index.js"],
   "engines": {
     "node": ">=18"
   },

@@ -1,11 +1,23 @@
 {
   "name": "@livemdx/runtime",
-  "version": "0.0.1",
   "private": false,
+  "version": "0.1.0",
+  "description": "LiveMDX browser runtime for page updates",
   "type": "module",
+  "main": "./dist.js",
+  "files": ["dist.js"],
   "scripts": {
     "build": "esbuild src/index.ts --bundle --minify --platform=browser --target=es2020 --outfile=dist.js",
     "typecheck": "tsc --noEmit"
   },
-  "dependencies": {}
+  "keywords": ["mdx", "live", "preview", "runtime"],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/livemdx.git"
+  },
+  "engines": {
+    "node": ">=18"
+  }
 }
