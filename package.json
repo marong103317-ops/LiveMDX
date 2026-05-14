@@ -1,0 +1,26 @@
+{
+  "name": "livemdx",
+  "private": true,
+  "scripts": {
+    "build": "pnpm --filter runtime build && pnpm --filter core build && pnpm --filter livemdx build && pnpm --filter livemdx-vscode build",
+    "typecheck": "tsc -b",
+    "lint": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.2",
+    "@types/ws": "^8.18.1",
+    "esbuild": "^0.25.2",
+    "typescript": "^5.8.3",
+    "vitest": "^4.1.5",
+    "ws": "^8.20.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6"
+  }
+}

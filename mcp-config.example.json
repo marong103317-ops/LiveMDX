@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "LiveMDX": {
+      "command": "npx",
+      "args": ["-y", "livemdx"],
+      "env": {}
+    }
+  }
+}

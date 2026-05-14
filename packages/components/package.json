@@ -1,0 +1,15 @@
+{
+  "name": "@livemdx/components",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "main": "./index.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "antd": "^5.22.0",
+    "echarts": "^5.5.0",
+    "lodash": "^4.17.21"
+  }
+}
