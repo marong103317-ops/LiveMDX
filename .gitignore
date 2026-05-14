@@ -1,0 +1,13 @@
+docs/
+dist/
+node_modules/
+*.tsbuildinfo
+packages/core/src/compiler/_runtime.ts
+
+.trae/
+packages/cli/dist/
+packages/core/dist/
+packages/runtime/dist/
+packages/vscode/dist/
+.DS_Store
+example/
