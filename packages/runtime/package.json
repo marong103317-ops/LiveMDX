@@ -1,7 +1,7 @@
 {
   "name": "@livemdx/runtime",
-  "version": "0.0.0",
-  "private": true,
+  "version": "0.0.1",
+  "private": false,
   "type": "module",
   "scripts": {
     "build": "esbuild src/index.ts --bundle --minify --platform=browser --target=es2020 --outfile=dist.js",

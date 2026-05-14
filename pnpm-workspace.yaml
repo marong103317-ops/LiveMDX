@@ -3,3 +3,5 @@ packages:
 allowBuilds:
   esbuild: false
   keytar: true
+overrides:
+  livemdx: 'link:'

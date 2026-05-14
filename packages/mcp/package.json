@@ -1,7 +1,7 @@
 {
   "name": "@livemdx/mcp",
-  "version": "0.0.0",
-  "private": true,
+  "version": "0.0.1",
+  "private": false,
   "type": "module",
   "bin": {
     "livemdx-mcp": "./dist/index.js"
