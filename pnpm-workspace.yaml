@@ -4,4 +4,4 @@ allowBuilds:
   esbuild: false
   keytar: true
 overrides:
-  livemdx: 'link:'
+  livemdx: 'link:packages/cli'

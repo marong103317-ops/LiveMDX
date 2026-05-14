@@ -1,6 +1,6 @@
 {
-  "name": "livemdx",
-  "private": false,
+  "name": "livemdx-monorepo",
+  "private": true,
   "scripts": {
     "build": "pnpm --filter runtime build && pnpm --filter core build && pnpm --filter livemdx build && pnpm --filter livemdx-vscode build",
     "typecheck": "tsc -b",
@@ -20,7 +20,7 @@
     "node": ">=18"
   },
   "dependencies": {
-    "livemdx": "link:",
+    "livemdx": "link:packages/cli",
     "react": "^19.2.6",
     "react-dom": "^19.2.6"
   }

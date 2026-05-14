@@ -5,15 +5,15 @@ settings:
   excludeLinksFromLockfile: false
 
 overrides:
-  livemdx: 'link:'
+  livemdx: link:packages/cli
 
 importers:
 
   .:
     dependencies:
       livemdx:
-        specifier: 'link:'
-        version: 'link:'
+        specifier: link:packages/cli
+        version: link:packages/cli
       react:
         specifier: ^19.2.6
         version: 19.2.6

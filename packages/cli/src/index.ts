@@ -9,6 +9,8 @@ import { handleInit } from './commands/init.js';
 import { handleAdd } from './commands/add.js';
 import { handleLs } from './commands/ls.js';
 
+declare const VERSION: string;
+
 // ──────────────────────────────────────────────
 // Foreground MCP mode (dependency-injected)
 // ──────────────────────────────────────────────
@@ -64,7 +66,7 @@ if (process.env.LIVEMDX_DAEMON === '1') {
   program
     .name('livemdx')
     .description('LiveMDX — local MDX compile & push daemon')
-    .version('0.0.0')
+    .version(VERSION)
     .action(async () => {
       const { startDaemon, stopDaemon, createMcpServer, StdioServerTransport } =
         await import('@livemdx/core');

@@ -11,3 +11,4 @@ packages/runtime/dist/
 packages/vscode/dist/
 .DS_Store
 example/
+*.vsix

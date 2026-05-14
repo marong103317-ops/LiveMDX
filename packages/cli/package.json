@@ -1,12 +1,12 @@
 {
   "name": "livemdx",
-  "version": "1.0.0",
+  "version": "0.1.0",
   "type": "module",
   "bin": {
     "livemdx": "./dist/index.js"
   },
   "scripts": {
-    "build": "esbuild src/index.ts --bundle --platform=node --target=node18 --format=esm --outfile=dist/index.js --packages=external --sourcemap --banner:js='#!/usr/bin/env node'",
+    "build": "esbuild src/index.ts --bundle --platform=node --target=node18 --format=esm --outfile=dist/index.js --packages=external --sourcemap --banner:js='#!/usr/bin/env node' --define:VERSION=$(node -e \"process.stdout.write(JSON.stringify(require('./package.json').version))\")",
     "typecheck": "tsc --noEmit",
     "pack": "npm pack"
   },

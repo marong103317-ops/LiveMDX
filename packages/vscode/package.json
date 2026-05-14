@@ -31,5 +31,10 @@
       }
     ]
   },
-  "publisher": "livemdx"
+  "publisher": "livemdx",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/max-lee/livemdx"
+  }
 }
